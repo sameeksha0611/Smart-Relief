@@ -1,0 +1,312 @@
+/* GENERAL BODY */
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    min-height:100vh;
+    text-align:center;
+
+    background:#f5f7fb;
+    color:#1f2937;
+}
+
+html, body {
+    height: 100%;
+}
+
+
+
+/* MAIN CONTAINER */
+.container-container {
+    width: 80%;
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 30px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: 36px;
+}
+
+h2{
+    color:#2E7D32;
+    font-weight:700;
+}
+
+.text-muted{
+    color:#6b7280 !important;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+.mood-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.mood-card {
+    width: 350px;
+}
+
+.card {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+/* BUTTONS */
+.custom-btn {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+.custom-btn:hover {
+    background-color: #45a049;
+}
+
+.mood-btn {
+    width: 70px;
+    height: 70px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TIMER TEXT */
+#timer {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+
+/* BREATHING CIRCLE */
+#breathing-circle {
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background-color: #4CAF50;
+    transition: transform 4s ease-in-out;
+}
+
+
+/* GAME CIRCLE */
+#circle {
+    width: 120px;
+    height: 120px;
+    background-color: #ff6b6b;
+    border-radius: 50%;
+    margin: 20px auto;
+    cursor: pointer;
+}
+
+
+/* SCORE TEXT */
+#score {
+    font-size: 20px;
+}
+
+.custom-navbar{
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.custom-navbar .navbar-brand{
+    color:#2E7D32 !important;
+    font-weight:700;
+}
+
+.custom-navbar .nav-link{
+    color:#374151 !important;
+}
+
+.custom-navbar .nav-link:hover{
+    color:#3B82F6 !important;
+}
+
+.chart-container {
+    width: 80%;
+    height: 300px;
+    margin: auto;
+}
+
+.question-card {
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.question-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.option-box {
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.option-box:hover {
+    background: #f0fff4;
+}
+
+.form-check-input:checked {
+    background-color: #2E7D32;
+    border-color: #2E7D32;
+}
+
+.btn-success {
+    background-color: #2E7D32;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #1B5E20;
+}
+
+/* Assessment Page */
+.assessment-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+
+.question-box {
+    background: #f8fbfd;
+    border-left: 6px solid #4CAF50;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Question text */
+.question-box p {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.question-box:hover{
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+/* Options below question */
+.option-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    padding: 18px 22px;
+    background: #fff;
+    border: 2px solid #e5e7eb;
+    border-radius: 15px;
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.option-item:hover {
+    border-color: #4CAF50;
+    background: #f7fff8;
+}
+
+/* Radio button */
+.option-item input[type="radio"] {
+    accent-color: #4CAF50;
+    transform: scale(1.4);
+    margin-right: 18px;
+}
+
+/* Option text */
+.option-item label {
+    font-size: 17px;
+    color: #374151;
+    cursor: pointer;
+    width:100%;
+}
+
+.submit-btn{
+    background:#3B82F6;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:15px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    background:#2563EB;
+    transform:translateY(-2px);
+}
+
+/* Admin Pages */
+
+.admin-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+.admin-title{
+    color:#2E7D32;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.admin-form-control{
+    border-radius:12px;
+    padding:12px;
+    border:1px solid #d1d5db;
+}
+
+.admin-form-control:focus{
+    border-color:#4CAF50;
+    box-shadow:0 0 0 0.2rem rgba(76,175,80,.2);
+}
+
+.admin-btn{
+    border-radius:12px;
+    padding:10px 24px;
+    font-weight:600;
+}
+
+.admin-table{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.admin-table th{
+    background:#4CAF50;
+    color:white;
+}
